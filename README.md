@@ -24,4 +24,8 @@ Network Security Groups are used to control and secure traffic between different
 
 ## Project Instructions:
 
-See [AWS Three Tier Web Architecture](https://catalog.us-east-1.prod.workshops.aws/workshops/85cd2bb2-7f79-4e96-bdee-8078e469752a/en-US)
+Live Deployment URL [here](http://project.coral.qd.je/)
+
+screenshots in assets directory.
+
+Source [AWS Three Tier Web Architecture](https://catalog.us-east-1.prod.workshops.aws/workshops/85cd2bb2-7f79-4e96-bdee-8078e469752a/en-US)
